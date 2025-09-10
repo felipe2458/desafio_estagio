@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Icons+Outlined" rel="stylesheet">
   <link rel="stylesheet" href="./CSS/style.css">
   <title>TaskNest</title>
 </head>
@@ -17,6 +18,19 @@
       </button>
     </div><!-- container-menu -->
   </header>
+
+  <main>
+    <div id="addOverlay"></div><!-- #addOverlay -->
+
+    <div class="container-options-menu" id="container_menu">
+      <div class="option">
+        <button onclick="showTasks()">
+          <p>Mostrar tarefas</p>
+          <i class="material-icons-outlined">assignment</i>
+        </button>
+      </div><!-- option -->
+    </div><!-- container-options-menu -->
+  </main>
 
   <script src="./JS/script.js"></script>
 </body>

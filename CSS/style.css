@@ -56,6 +56,76 @@ header .container-menu button{
   color: #ffffff85;
 }
 
+main{
+  width: 100%;
+  height: calc(100% - 4.5rem);
+  overflow-x: hidden;
+  position: relative;
+}
+
+main #addOverlay{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  transition: background-color 0.5s;
+  z-index: 1;
+}
+
+main #addOverlay.show{
+  background-color: #00000057;
+  z-index: -1;
+}
+
+main .container-options-menu{
+  width: clamp(20rem, 20vw, 50%);
+  height: 100%;
+  background: linear-gradient(to bottom, #2c2675, #0b0730);
+  box-shadow: 0 0 2rem #ffffff0a;
+  position: absolute;
+  right: -30%;
+  transition: right 0.3s;
+  z-index: 2;
+  padding: .7rem;
+}
+
+main .container-options-menu.show{
+  right: 0 !important;
+}
+
+.container-options-menu .option{
+  width: 100%;
+  height: 4rem;
+  background-color: #00000033;
+  border-radius: 1rem;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.container-options-menu .option:hover{
+  transform: scale(1.03);
+  background-color: #70707033;
+}
+
+.container-options-menu .option button{
+  width: 100%;
+  height: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+}
+
+.option button p{
+  font-size: 1.3rem;
+}
+
 @keyframes toggleMenu{
   0%{
     transform: scale(1);
