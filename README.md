@@ -13,4 +13,4 @@ Temos um campo de texto que ao apertar o botão, gostaríamos de inserir a descr
 O objetivo aqui é simples, garantir que o botão ao ser apertado insira o campo de texto como uma nova tarefa na lista.
 Além disso devemos deixar a listagem com uma visualização mais agradável.
 
-Dicas: Fique a vontade para pesquisar como resolver o problema, seja utilizando manipulação de DOM ou jQuery. O HTML pode ser manipulado a partir da criação de elementos e nós.
+Dicas: Fique a vontade para pesquisar como resolver o problema, seja utilizando manipulação de DOM ou jQuery. O HTML pode ser manipulado a partir da criação de elementos e nós.****

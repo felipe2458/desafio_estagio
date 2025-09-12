@@ -49,10 +49,37 @@ form.addEventListener('submit', function (e) {
     }
 
     tasks.push(taskName);
-    
+
     localStorage.setItem("tasks", JSON.stringify(tasks));
 });
 
 function showTasks(){
-   return;
+    const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    const showTasks = document.getElementById("show_tasks");
+    const registerTasks = document.getElementById("register_tasks");
+    const pTasks = document.getElementById("p-tasks");
+
+    showTasks.classList.toggle("showTaks");
+    registerTasks.classList.toggle("showTaks");
+
+    pTasks.innerText = showTasks.classList.contains("showTaks") ? "Registre sua nova tarefa" : "Mostrar tarefas";
+
+    toggleMenu();
+
+    const lisTasksWrapper = document.getElementById("list-tasks-wrapper");
+
+    lisTasksWrapper.innerHTML = "";
+
+    const ol = document.createElement("ol");
+
+    lisTasksWrapper.appendChild(ol);
+
+    for(let i = 0; i < tasks.length; i++){
+        const li = document.createElement("li");
+        const checkBox = document.createElement("input");
+        checkBox.type = "checkbox";
+        li.innerText = tasks[i];
+        li.appendChild(checkBox);
+        ol.appendChild(li);
+    }
 }

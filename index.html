@@ -24,18 +24,18 @@
   </header>
 
   <main>
+    <div class="container-options-menu" id="container_menu">
+      <div class="option">
+        <button onclick="showTasks()">
+          <p id="p-tasks">Mostrar tarefas</p>
+          <i class="material-icons-outlined">assignment</i>
+        </button>
+      </div><!-- option -->
+    </div><!-- container-options-menu -->
+
+    <div id="addOverlay" onclick="toggleMenu()"></div><!-- #addOverlay -->
+
     <section id="register_tasks">
-      <div class="container-options-menu" id="container_menu">
-        <div class="option">
-          <button onclick="showTasks()">
-            <p>Mostrar tarefas</p>
-            <i class="material-icons-outlined">assignment</i>
-          </button>
-        </div><!-- option -->
-      </div><!-- container-options-menu -->
-
-      <div id="addOverlay" onclick="toggleMenu()"></div><!-- #addOverlay -->
-
       <section class="container-register-tasks">
         <header>
           <h1>Registre sua nova <span>tarefa</span>!</h1>
@@ -59,7 +59,13 @@
     </section><!-- register_tasks -->
 
     <section id="show_tasks">
-      
+      <section class="container-list-tasks">
+        <header>
+          <h1>Lista de <span>tarefas</span></h1>
+        </header>
+
+        <div id="list-tasks-wrapper"></div><!-- list-tasks-wrapper -->
+      </section><!-- container-list-tasks -->
     </section><!-- show_tasks -->
   </main>
 
