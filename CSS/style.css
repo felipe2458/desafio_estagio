@@ -13,7 +13,7 @@ body{
   background: linear-gradient(to bottom, #1f1c4c, #0f0c29);
 }
 
-header{
+body > header{
   width: 100%;
   height: 4.5rem;
   display: flex;
@@ -67,16 +67,16 @@ main #addOverlay{
   width: 100%;
   height: 100%;
   position: absolute;
+  z-index: -1;
   top: 0;
   left: 0;
   background-color: transparent;
   transition: background-color 0.5s;
-  z-index: 1;
 }
 
 main #addOverlay.show{
   background-color: #00000057;
-  z-index: -1;
+  z-index: 1;
 }
 
 main .container-options-menu{
@@ -124,6 +124,135 @@ main .container-options-menu.show{
 
 .option button p{
   font-size: 1.3rem;
+}
+
+main section.container-register-tasks{
+  width: 100%;
+  height: 100%;
+}
+
+.container-register-tasks header{
+  width: 100%;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-family: "Open Sans", sans-serif;
+}
+
+.container-register-tasks header h1{
+  font-size: 3rem;
+}
+
+.container-register-tasks header h1 span{
+  color: #ffffff85;
+}
+
+.container-register-tasks section.register-task-wrapper{
+  width: 100%;
+  height: clamp(30rem, 30vw, 50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-task-wrapper form{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 5rem;
+  gap: 2.5rem;
+}
+
+form .input-text-wrapper{
+  width: clamp(70%, 70vw, 35rem);
+  height: 4rem;
+  position: relative;
+  color: white;
+  font-family: "Open Sans", sans-serif;
+  display: flex;
+  align-items: center;
+}
+
+.input-text-wrapper input{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #ffffff05;
+  border: none;
+  outline: none;
+  font-size: 1.5rem;
+  padding: 0 1rem;
+  color: white;
+  border-bottom: 1px solid #ffffff85;
+  border-radius: 1rem;
+  transition: border-bottom 0.3s;
+  transition: background 0.3s;
+}
+
+.input-text-wrapper label{
+  position: relative;
+  font-size: 1.3rem;;
+  left: 1rem;
+  transition: color 0.3s, transform 0.3s, font-size 0.3s;
+}
+
+.input-text-wrapper label.lock{
+  color: #ffffff85 !important;
+  transform: translateY(-3rem) !important;
+  font-size: 1rem !important;
+}
+
+.input-text-wrapper input:focus{
+  background: #ffffff1f;
+}
+
+.input-text-wrapper input:focus ~ label{
+  color: #ffffff85;
+  transform: translateY(-3rem);
+  font-size: 1rem;
+}
+
+.button-register-wrapper{
+  width: clamp(30%, 70vw, 25rem);
+}
+
+.button-register-wrapper button{
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: linear-gradient(to bottom, #2c2675, #0b0730);
+  padding: 1rem;
+  border-radius: 1rem;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  box-shadow: 0 0 2rem #ffffff0a;
+  position: relative;
+}
+
+.button-register-wrapper button::before{
+  transition: background-color 0.3s;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 1rem;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+}
+
+.button-register-wrapper button:hover::before{
+  background-color: #00000033;
 }
 
 @keyframes toggleMenu{

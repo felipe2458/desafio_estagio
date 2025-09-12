@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Icons+Outlined" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./CSS/style.css">
   <title>TaskNest</title>
 </head>
@@ -20,8 +23,6 @@
   </header>
 
   <main>
-    <div id="addOverlay"></div><!-- #addOverlay -->
-
     <div class="container-options-menu" id="container_menu">
       <div class="option">
         <button onclick="showTasks()">
@@ -30,6 +31,29 @@
         </button>
       </div><!-- option -->
     </div><!-- container-options-menu -->
+
+    <div id="addOverlay" onclick="toggleMenu()"></div><!-- #addOverlay -->
+
+    <section class="container-register-tasks">
+      <header>
+        <h1>Registre sua nova <span>tarefa</span>!</h1>
+      </header>
+
+      <section class="register-task-wrapper">
+        <form>
+          <div class="input-text-wrapper">
+            <input type="text" id="input_task_name">
+            <label for="input_task_name" id="label_input_task_name">Nome da tarefa</label>
+          </div><!-- input-text-wrapper -->
+
+          <div class="button-register-wrapper">
+            <button>
+              Cadastrar tarefa
+            </button>
+          </div><!-- button-register-wrapper -->
+        </form>
+      </section><!-- register-task-wrapper -->
+    </section><!-- container-register-tasks -->
   </main>
 
   <script src="./JS/script.js"></script>
