@@ -79,13 +79,29 @@ main #addOverlay.show{
   z-index: 1;
 }
 
+main #register_tasks{
+  display: block;
+}
+
+main #show_tasks{
+  display: none;
+}
+
+main #register_tasks.showTaks{
+  display: none;
+}
+
+main #show_tasks.showTaks{
+  display: block;
+}
+
 main .container-options-menu{
   width: clamp(20rem, 20vw, 50%);
   height: 100%;
   background: linear-gradient(to bottom, #2c2675, #0b0730);
   box-shadow: 0 0 2rem #ffffff0a;
   position: absolute;
-  right: -30%;
+  right: -100rem;
   transition: right 0.3s;
   z-index: 2;
   padding: .7rem;

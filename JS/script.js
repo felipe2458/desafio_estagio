@@ -3,6 +3,7 @@ const containerMenu = document.getElementById("container_menu");
 const addOverlay = document.getElementById("addOverlay");
 const inputAddtask = document.getElementById("input_task_name");
 const labelInputAddtask = document.getElementById("label_input_task_name");
+const form = document.getElementById("form");
 
 function toggleMenu(){
     let menuActive = iconMenu.innerText === "menu";
@@ -30,6 +31,26 @@ inputAddtask.addEventListener('input', function (e) {
     labelInputAddtask.classList.remove("lock");
 
     e.target.value = "";
+});
+
+form.addEventListener('submit', function (e) {
+    let taskName = inputAddtask.value.trim();
+
+    if(taskName.length === 0){
+        e.preventDefault();
+        return;
+    }
+
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+    if(tasks.includes(taskName)){
+        e.preventDefault();
+        return;
+    }
+
+    tasks.push(taskName);
+    
+    localStorage.setItem("tasks", JSON.stringify(tasks));
 });
 
 function showTasks(){

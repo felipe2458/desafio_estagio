@@ -24,37 +24,43 @@
   </header>
 
   <main>
-    <div class="container-options-menu" id="container_menu">
-      <div class="option">
-        <button onclick="showTasks()">
-          <p>Mostrar tarefas</p>
-          <i class="material-icons-outlined">assignment</i>
-        </button>
-      </div><!-- option -->
-    </div><!-- container-options-menu -->
+    <section id="register_tasks">
+      <div class="container-options-menu" id="container_menu">
+        <div class="option">
+          <button onclick="showTasks()">
+            <p>Mostrar tarefas</p>
+            <i class="material-icons-outlined">assignment</i>
+          </button>
+        </div><!-- option -->
+      </div><!-- container-options-menu -->
 
-    <div id="addOverlay" onclick="toggleMenu()"></div><!-- #addOverlay -->
+      <div id="addOverlay" onclick="toggleMenu()"></div><!-- #addOverlay -->
 
-    <section class="container-register-tasks">
-      <header>
-        <h1>Registre sua nova <span>tarefa</span>!</h1>
-      </header>
+      <section class="container-register-tasks">
+        <header>
+          <h1>Registre sua nova <span>tarefa</span>!</h1>
+        </header>
 
-      <section class="register-task-wrapper">
-        <form>
-          <div class="input-text-wrapper">
-            <input type="text" id="input_task_name">
-            <label for="input_task_name" id="label_input_task_name">Nome da tarefa</label>
-          </div><!-- input-text-wrapper -->
+        <section class="register-task-wrapper">
+          <form id="form">
+            <div class="input-text-wrapper">
+              <input type="text" id="input_task_name">
+              <label for="input_task_name" id="label_input_task_name">Nome da tarefa</label>
+            </div><!-- input-text-wrapper -->
 
-          <div class="button-register-wrapper">
-            <button>
-              Cadastrar tarefa
-            </button>
-          </div><!-- button-register-wrapper -->
-        </form>
-      </section><!-- register-task-wrapper -->
-    </section><!-- container-register-tasks -->
+            <div class="button-register-wrapper">
+              <button>
+                Cadastrar tarefa
+              </button>
+            </div><!-- button-register-wrapper -->
+          </form>
+        </section><!-- register-task-wrapper -->
+      </section><!-- container-register-tasks -->
+    </section><!-- register_tasks -->
+
+    <section id="show_tasks">
+      
+    </section><!-- show_tasks -->
   </main>
 
   <script src="./JS/script.js"></script>
