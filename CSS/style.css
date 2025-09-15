@@ -282,34 +282,47 @@ form .input-text-wrapper{
   flex-direction: column;
 }
 
-.container-list-tasks #list-tasks-wrapper{
+.container-list-tasks .container-all-tasks{
   width: clamp(15rem, 100vw, 85%);
-  height: 90%;
-  background-color: rgba(7, 6, 46, 0.466);
-  padding: 1rem 3rem;
+  height: clamp(30rem, 100vw, 90%);
+  background-color: #07062e77;
   color: white;
+  overflow-y: scroll;
 }
 
-#list-tasks-wrapper ol{
+.container-all-tasks .sub-header{
+  width: 100%;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0000002f;
+}
+
+.container-list-tasks .style-list-tasks{
+  padding: 1rem 3rem;
+}
+
+.style-list-tasks ol{
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
-#list-tasks-wrapper ol li{
+.style-list-tasks ol li{
   font-size: 1.3rem;
   color: white;
 }
 
-#list-tasks-wrapper ol li::marker{
+.style-list-tasks ol li::marker{
   color: gray;
 }
 
-#list-tasks-wrapper ol li input{
+.style-list-tasks ol li input{
   margin-left: 1rem;
 }
 
-#list-tasks-wrapper ol li input:checked{
+.style-list-tasks ol li input:checked{
   accent-color: #4bcc4b;
 }
 
